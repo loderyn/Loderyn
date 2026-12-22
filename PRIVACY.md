@@ -28,6 +28,7 @@ Everything you enter in the app is stored in a local SQLite database in the "Lod
 - Highlights and notes in PDFs
 - Copies of the files you add to the Library, and their small previews
 - Settings and automatic backups
+- A copy of each piece of feedback you send
 - Copies of the AI's answers (so the same request isn't sent again for the same document)
 - The Google Gemini key you paste in for the AI features. This key is encrypted with Windows' own encryption system (DPAPI) and can only be decrypted by your Windows account.
 
@@ -43,7 +44,7 @@ AI features are optional and off by default. To turn them on, you enter the Gemi
 
 **What is sent, and when?** Content is sent only when you use an AI feature:
 
-- **Summaries, practice quizzes and card generation:** the text of the document you chose. If the document is scanned or its text can't be read, the PDF file itself.
+- **Summaries, practice quizzes and card generation:** the text of the document you chose. If the document is scanned or its text can't be read, the PDF file itself. If a quiz is cut off, the questions prepared so far are also sent when the remaining ones are requested.
 - **Asking a document questions:** the document's text or PDF, your question, and the last 4 questions and answers from the same conversation.
 - **Extracting concepts:** the content of the pages you chose.
 - **Word meanings:** the word you look up and, if there is one, the sentence it appears in.
@@ -97,7 +98,7 @@ If an error occurs in Loderyn, its details are written only to the "hata.log" fi
 - **Recipient and transfer:** your options are delivered through a Google Apps Script to a separate Gmail account that the developer uses for support, and stored on Google's servers outside Türkiye. As with any internet connection, Google can technically see your IP address while sending; this is not passed on to the developer.
 - **Retention:** feedback is moved to the trash automatically 90 days after it was sent, and Gmail deletes it permanently within 30 days at the latest.
 
-No feedback is ever sent unless you press Send.
+No feedback is ever sent unless you press Send. If there is no internet when you press it, your feedback is kept on your computer and sent automatically later.
 
 ### 4.3. Microsoft Store and Windows
 
