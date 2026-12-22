@@ -129,7 +129,7 @@ Haklarını şöyle kullanabilirsin:
 
 - Bilgisayarındaki bütün Loderyn verilerini istediğin an silebilirsin: Ayarlar, Veriler ve yedek, Bütün verilerimi sil. Bu işlem geri alınamaz ve ders klasörlerindeki kendi dosyalarına dokunmaz.
 - Yapay zekâ için verdiğin açık rızayı istediğin an geri alabilirsin: Ayarlar, Yapay zekâ, İzni geri al.
-- Geri bildirimler sana bağlanabilecek hiçbir bilgi içermediği için hangisinin sana ait olduğu bulunamaz; hepsi 90 gün sonra kendiliğinden silinir. Loderyn'in eski bir beta sürümünden geri bildirim ya da hata raporu gönderdiysen bunları Ayarlar, Veriler ve yedek, Gönderdiklerimi sil ile hemen sildirebilirsin.
+- Geri bildirimler sana bağlanabilecek hiçbir bilgi içermediği için hangisinin sana ait olduğu bulunamaz; hepsi 90 gün sonra kendiliğinden silinir.
 - KVKK'nın öngördüğü başvuru ve şikâyet yollarını kullanma hakkın saklıdır.
 - Google'a doğrudan gönderilen yapay zekâ içerikleri geliştiricinin elinde değildir. Bunlarla ilgili taleplerini Google'ın kendi araçlarıyla ya da doğrudan Google'a iletebilirsin.
 

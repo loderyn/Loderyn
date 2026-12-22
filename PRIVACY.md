@@ -129,7 +129,7 @@ How to use your rights:
 
 - You can delete all Loderyn data on your computer at any time: Settings, Data and backup, Delete all my data. This cannot be undone, and it doesn't touch your own files in your course folders.
 - You can withdraw your explicit consent for AI at any time: Settings, AI, Withdraw permission.
-- Because feedback contains nothing that can be linked to you, it isn't possible to find which feedback is yours; all of it is deleted automatically after 90 days. If you sent feedback or an error report from an older beta version of Loderyn, you can have it deleted right away with Settings, Data and backup, Delete what I sent.
+- Because feedback contains nothing that can be linked to you, it isn't possible to find which feedback is yours; all of it is deleted automatically after 90 days.
 - Your right to use the application and complaint methods provided by the KVKK is reserved.
 - AI content sent directly to Google is not held by the developer. For requests about it, use Google's own tools or contact Google directly.
 
