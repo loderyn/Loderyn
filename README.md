@@ -1,81 +1,194 @@
-<p align="center"><img src="images/logo.png" alt="Loderyn" width="96"></p>
-<h1 align="center">Loderyn</h1>
-<p align="center"><b>Plan it. Read it. Get it done.</b><br>Coming soon to the Microsoft Store · Windows 10 / 11</p>
-<p align="center"><a href="PRIVACY.md">Privacy and terms</a> · <a href="https://x.com/loderynapp">X</a> · <a href="https://www.instagram.com/loderynapp/">Instagram</a></p>
+<p align="center">
+  <img src="images/hero.webp" alt="Loderyn. Plan it. Read it. Get it done. The Today screen of the Windows app, with a daily plan, tomorrow's classes and upcoming exams." width="100%">
+</p>
 
-<img src="images/calendar.webp" alt="Weekly classes and study sessions in the Loderyn calendar" width="100%">
+<h3 align="center">Your calendar, PDFs, notes and focus timer. One window, no account.</h3>
 
-Loderyn is a productivity app for Windows. Your calendar, PDFs, notes and focus timer in one window. It works offline, with no account.
+<p align="center"><b>Coming soon to the Microsoft Store</b> · Free · Windows 10 and 11 · English and Turkish</p>
 
-## What will you get done today?
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="images/today.webp" alt="Today screen" width="100%">
-      <br><b>Today</b><br>Today's plan, today's classes and a countdown to your next exams.
-    </td>
-    <td width="50%" valign="top">
-      <img src="images/reader.webp" alt="PDF reader screen" width="100%">
-      <br><b>Reader</b><br>Highlight PDFs in four colors, add page notes, turn a selection into a card.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="images/exams.webp" alt="Exams screen" width="100%">
-      <br><b>Exams</b><br>A day-by-day countdown for midterms, finals and quizzes, and how ready you are.
-    </td>
-    <td width="50%" valign="top">
-      <img src="images/focus.webp" alt="Focus screen" width="100%">
-      <br><b>Focus</b><br>Start the Pomodoro timer; your time is logged per course.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="images/questions.webp" alt="Questions screen" width="100%">
-      <br><b>Questions</b><br>Track the questions you solve and the ones you miss, topic by topic.
-    </td>
-    <td width="50%" valign="top">
-      <img src="images/report.webp" alt="Report screen" width="100%">
-      <br><b>Report</b><br>How much you studied, where you made progress and where you're behind.
-    </td>
-  </tr>
-</table>
-
-Also included: class schedule, absence tracking, grade average, library, notes, concepts, dictionary and a knowledge map.
-
-## From lecture notes to practice questions
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="images/summary.webp" alt="A PDF in the reader with an AI-generated summary in the side panel" width="100%">
-      <br><b>Summary</b><br>A lecture summary organized by topic.
-    </td>
-    <td width="50%" valign="top">
-      <img src="images/quiz.webp" alt="An AI-generated multiple-choice quiz in the side panel" width="100%">
-      <br><b>Practice quiz</b><br>Multiple-choice questions from the same notes.
-    </td>
-  </tr>
-</table>
-
-AI is optional and only for people aged 18 or over. It uses your own Google Gemini key. Loderyn asks for consent before first use and sends only the content you select directly to Google. Everything else works with AI turned off.
-
-## Your data stays on your computer
-
-- **No account.** No name, email or password.
-- **No tracking, no ads.** No analytics or usage statistics.
-- **No server.** Loderyn has no server of its own.
-- **Everything in one folder.** Your data sits in the "Loderyn Verileri" folder on your PC.
-
-The [privacy policy](PRIVACY.md) lists every case where information leaves your computer.
-
-## Problems and ideas
-
-Send them from the **Send feedback** window inside the app. Please don't post personal information here.
+<p align="center">
+  <a href="#plan">Plan</a> ·
+  <a href="#read">Read</a> ·
+  <a href="#remember">Remember</a> ·
+  <a href="#focus">Focus</a> ·
+  <a href="#for-students">For students</a> ·
+  <a href="#ai-if-you-want-it">AI</a> ·
+  <a href="#your-data-stays-with-you">Privacy</a> ·
+  <a href="#questions-you-might-have">FAQ</a>
+</p>
 
 ---
 
-This page introduces Loderyn; the source code is not published here. Loderyn is an independent app and is not affiliated with Google, Microsoft or GitHub.
+Your plan is in one app, the PDF is in another, the notes are in a third, and the timer is on your phone, next to everything that distracts you. Loderyn puts them in one Windows program. It opens on what you have to do today, and it works without the internet.
 
-© 2026 Loderyn
+<table>
+  <tr>
+    <td align="center" width="25%"><b>Free</b><br>No ads, no subscription</td>
+    <td align="center" width="25%"><b>No account</b><br>Install it and start</td>
+    <td align="center" width="25%"><b>Works offline</b><br>Only AI and feedback go online</td>
+    <td align="center" width="25%"><b>Native Windows app</b><br>Not a web page in a window</td>
+  </tr>
+</table>
+
+## Plan
+
+<img src="images/plan.webp" alt="The weekly calendar with the exam countdown screen in front of it" width="100%">
+
+- **Today** shows the day's sessions, classes, recent notes and the nearest deadline. Press Start on a session and the timer runs for it.
+- **Calendar** puts your weekly schedule, planned sessions and exams side by side.
+- **Exam prep** counts down the days, shows how ready you are and builds a daily plan from the topics you have left.
+- **Export** your calendar to Google Calendar, Outlook or Apple Calendar as an `.ics` file.
+
+## Read
+
+<img src="images/read.webp" alt="The PDF reader with highlighted text and page notes, with the library in front of it" width="100%">
+
+- **Highlight in four colors**, add page notes and search inside the PDF.
+- **Turn a selection into a flashcard** without leaving the page.
+- **Open Word, PowerPoint and Excel files** in the same reader. Loderyn converts them on your computer.
+- **Library** keeps every file with a thumbnail, filtered by course. Point it at a folder and new files are added on their own.
+
+## Remember
+
+<img src="images/remember.webp" alt="The knowledge map linking courses, topics and concepts, with the dictionary in front of it" width="100%">
+
+- **Notes** with headings, lists, checkboxes, quotes and code, linked to your courses.
+- **Flashcards** that come back shortly before you would forget them.
+- **Knowledge map** that draws the links between courses, topics, notes and concepts.
+- **Dictionary** for the English words you look up, with a word quiz.
+
+## Focus
+
+<img src="images/progress.webp" alt="The weekly report with daily bars, with the Pomodoro focus timer in front of it" width="100%">
+
+- **Pomodoro timer** with your own lengths. Start or pause it from any screen with `Ctrl` `Space`.
+- **Weekly report** with time per day and per course, compared with the week before.
+- **Question log and mistake book** that show which topics keep going wrong.
+
+## For students
+
+<img src="images/term.webp" alt="The course list with progress bars, with the grade average screen in front of it" width="100%">
+
+- **Courses** with topics, progress, exams, notes and files on one page.
+- **Attendance** that tells you how many hours you can still miss.
+- **Grade average** that updates as soon as you change a letter grade.
+
+Not a student? Hide the pages you don't need. The calendar, reader, notes and timer work the same.
+
+## See every screen
+
+<details>
+<summary><b>Open the gallery</b></summary>
+<br>
+<table>
+  <tr>
+    <td width="50%"><img src="images/today.webp" alt="Today screen" width="100%"><br><b>Today</b></td>
+    <td width="50%"><img src="images/calendar.webp" alt="Calendar screen" width="100%"><br><b>Calendar</b></td>
+  </tr>
+  <tr>
+    <td><img src="images/exams.webp" alt="Exam prep screen" width="100%"><br><b>Exam prep</b></td>
+    <td><img src="images/courses.webp" alt="Courses screen" width="100%"><br><b>Courses</b></td>
+  </tr>
+  <tr>
+    <td><img src="images/notes.webp" alt="Notes screen" width="100%"><br><b>Notes</b></td>
+    <td><img src="images/library.webp" alt="Library screen" width="100%"><br><b>Library</b></td>
+  </tr>
+  <tr>
+    <td><img src="images/reader.webp" alt="PDF reader with highlights and page notes" width="100%"><br><b>PDF reader</b></td>
+    <td><img src="images/summary.webp" alt="PDF reader with the optional AI summary open" width="100%"><br><b>Optional AI panel</b></td>
+  </tr>
+  <tr>
+    <td><img src="images/concepts.webp" alt="Concepts screen" width="100%"><br><b>Concepts</b></td>
+    <td><img src="images/map.webp" alt="Knowledge map screen" width="100%"><br><b>Knowledge map</b></td>
+  </tr>
+  <tr>
+    <td><img src="images/dictionary.webp" alt="Dictionary screen" width="100%"><br><b>Dictionary</b></td>
+    <td><img src="images/questions.webp" alt="Questions screen" width="100%"><br><b>Questions</b></td>
+  </tr>
+  <tr>
+    <td><img src="images/focus.webp" alt="Focus screen" width="100%"><br><b>Focus</b></td>
+    <td><img src="images/report.webp" alt="Weekly report screen" width="100%"><br><b>Weekly report</b></td>
+  </tr>
+  <tr>
+    <td><img src="images/attendance.webp" alt="Attendance screen" width="100%"><br><b>Attendance</b></td>
+    <td><img src="images/gpa.webp" alt="Grade average screen" width="100%"><br><b>Grade average</b></td>
+  </tr>
+</table>
+<p>The names and courses in the screenshots are made up.</p>
+</details>
+
+## AI, if you want it
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="images/summary.webp" alt="A PDF with an AI-generated summary in the side panel" width="100%"><br><b>Summarize a PDF</b><br>The main points, organized by topic, next to the page.</td>
+    <td width="50%" valign="top"><img src="images/quiz.webp" alt="A PDF with an AI-generated quiz in the side panel" width="100%"><br><b>Quiz yourself on it</b><br>Multiple-choice questions made from the same file.</td>
+  </tr>
+</table>
+
+You can also ask a PDF a question and see which pages the answer came from, or have flashcards and word meanings prepared for you.
+
+AI is off until you turn it on. It uses your own Google Gemini key, asks for your consent first and sends only the content you choose, straight to Google. It is for people aged 18 or over, and it can make mistakes, so check anything important. Everything else works without it.
+
+## Your data stays with you
+
+| What | In Loderyn |
+|---|---|
+| **Account** | None. No name, email or password. |
+| **Ads and tracking** | None. No analytics or usage statistics. |
+| **Loderyn's servers** | There aren't any. |
+| **Where your data is** | In one folder on your PC, with automatic backups. |
+| **Your Gemini key** | Encrypted by Windows for your user account. |
+| **Deleting everything** | One button in Settings. |
+
+Information leaves your computer only when you use AI or send feedback. The [privacy policy](PRIVACY.md) explains each case ([Türkçe](GIZLILIK.md)).
+
+## Made for the keyboard
+
+| Shortcut | What it does |
+|---|---|
+| `Ctrl` `K` | Search notes, courses, files and words |
+| `Ctrl` `N` | New note |
+| `Ctrl` `O` | Add a file to the library |
+| `Ctrl` `Space` | Start or pause the focus timer |
+| `Ctrl` `E` | Exam prep |
+| `Ctrl` `M` | Knowledge map |
+| `Ctrl` `0` | Weekly report |
+| `Ctrl` `Shift` `T` | Switch between light and dark theme |
+
+## Questions you might have
+
+<details>
+<summary><b>When can I download it?</b></summary>
+<br>Loderyn is coming soon to the Microsoft Store. Follow <a href="https://x.com/loderynapp">X</a> or <a href="https://www.instagram.com/loderynapp/">Instagram</a> to hear when it is out. There is no download here yet.
+</details>
+
+<details>
+<summary><b>Is it really free?</b></summary>
+<br>Yes. There are no ads and nothing to buy inside the app. AI features use your own Google Gemini key, under Google's terms and limits.
+</details>
+
+<details>
+<summary><b>Does it work on Mac, Linux or a phone?</b></summary>
+<br>No. Loderyn is for Windows 10 and 11 only.
+</details>
+
+<details>
+<summary><b>Can I move my data to another computer?</b></summary>
+<br>Yes. A backup from Settings carries your courses, notes, cards and history. Your PDFs and other files are not inside the backup, so copy those yourself. The Gemini key has to be entered again, because only your Windows account can unlock it.
+</details>
+
+<details>
+<summary><b>How do I report a problem?</b></summary>
+<br>Use the <b>Send feedback</b> window inside the app and tick the options that fit. Please don't post personal information here.
+</details>
+
+---
+
+<p align="center">
+  <img src="images/logo.png" alt="Loderyn logo" width="56"><br>
+  <b>Loderyn</b> is coming soon to the Microsoft Store.<br>
+  <a href="https://x.com/loderynapp">X</a> · <a href="https://www.instagram.com/loderynapp/">Instagram</a> · <a href="PRIVACY.md">Privacy and terms</a>
+</p>
+
+<p align="center"><sub>This page introduces Loderyn; the source code is not published here. Loderyn is an independent app and is not affiliated with Google, Microsoft, Apple or GitHub.<br>© 2026 Loderyn</sub></p>

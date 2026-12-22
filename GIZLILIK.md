@@ -7,7 +7,7 @@ Bu metin, Loderyn masaüstü uygulamasının hangi bilgileri nerede tuttuğunu, 
 ## 1. Kısaca
 
 - Loderyn hesap açmanı istemez. Ad, e-posta ya da şifre sorulmaz.
-- Loderyn'in kendine ait bir sunucusu yoktur. Ders çalışma verilerin uygulamanın bilgisayarındaki yerel veritabanında tutulur ve geliştirici bu verilere erişmez.
+- Loderyn'in kendine ait bir sunucusu yoktur. Uygulamaya girdiklerin bilgisayarındaki yerel veritabanında tutulur ve geliştirici bu verilere erişmez.
 - Loderyn reklam göstermez; takip, analiz ya da kullanım istatistiği toplamaz.
 - Bilgisayarından bilgi yalnızca şu durumlarda çıkar: yapay zekâ özelliklerini kullandığında (4.1) ve hazır seçeneklerden oluşan anonim geri bildirim gönderdiğinde (4.2). Bu aktarımları sen başlatırsın.
 - Bunlardan ayrı olarak Microsoft, Store ve Windows kapsamında kendi topladığı verileri kendi kurallarına göre işler (4.3).
@@ -72,7 +72,7 @@ Bu bilgiler Google'ın 23 Mart 2026 tarihli şartlarına dayanır. Google şartl
 
 **Hukuki sebep:** Geliştirici bu içeriği almaz ve saklamaz. Geliştiricinin bu aktarımda sorumlu sayıldığı ölçüde aktarım, yukarıdaki riskler sana anlatıldıktan sonra ayrıca verdiğin açık rızaya dayanır (KVKK m.5/1 ve m.9/6-a).
 
-**Neleri göndermemelisin?** Adın, öğrenci ya da kimlik numaran, sağlık bilgin gibi kişisel bilgileri, başkalarına ait kişisel bilgileri ve gizli belgeleri yapay zekâya gönderme. Belgede böyle bilgiler varsa önce çıkar.
+**Neleri göndermemelisin?** Adın, kimlik ya da öğrenci numaran, sağlık bilgin gibi kişisel bilgileri, başkalarına ait kişisel bilgileri ve gizli belgeleri yapay zekâya gönderme. Belgede böyle bilgiler varsa önce çıkar.
 
 **İzin ve yaş:** Yapay zekâyı ilk açtığında 18 yaşını doldurduğunu onaylaman ve açık rıza vermen istenir. Kutular boş gelir. Google'ın kuralları gereği 18 yaşından küçükler bu özellikleri kullanamaz.
 
@@ -150,8 +150,8 @@ Bu metin değişirse en üstteki tarih güncellenir ve Loderyn bir sonraki açı
 - Bu kullanım koşulları, KVKK kapsamındaki açık rızalardan ayrıdır. Koşulları kabul etmen, yapay zekâ için açık rıza vermen anlamına gelmez.
 - Loderyn ücretsiz sunulur. Kesintisiz ya da hatasız çalışacağı ve yapay zekâ çıktılarının doğruluğu garanti edilmez. Önemli verilerini düzenli olarak yedeklemen önerilir.
 - Bu hükümler, yürürlükteki emredici mevzuat gereği sınırlandırılamayan tüketici haklarını ve geliştiricinin kanundan doğan sorumluluğunu ortadan kaldırmaz.
-- Yapay zekânın ürettiği özetler, sorular, kartlar ve kelime bilgileri yanlış ya da eksik olabilir. Bunları ders kaynaklarınla karşılaştırarak kullan.
-- Loderyn'e eklediğin ders dosyalarının telif hakları sahiplerine aittir. Loderyn bu dosyaları yalnızca senin bilgisayarında gösterir ve kimseyle paylaşmaz. Dosyaları kullanma yetkisine sahip olduğundan, okulunun ve dosya sahibinin kurallarına uyduğundan emin olmak senin sorumluluğundadır. Yapay zekâya göndermek de buna dahildir.
+- Yapay zekânın ürettiği özetler, sorular, kartlar ve kelime bilgileri yanlış ya da eksik olabilir. Bunları asıl kaynakla karşılaştırarak kullan.
+- Loderyn'e eklediğin dosyaların telif hakları sahiplerine aittir. Loderyn bu dosyaları yalnızca senin bilgisayarında gösterir ve kimseyle paylaşmaz. Dosyaları kullanma yetkisine sahip olduğundan, okulunun ya da iş yerinin ve dosya sahibinin kurallarına uyduğundan emin olmak senin sorumluluğundadır. Yapay zekâya göndermek de buna dahildir.
 - Loderyn'i yasalara aykırı bir amaçla kullanamazsın.
 - Loderyn'de kullanılan açık kaynak kod kütüphaneleri ve lisansları, uygulamanın içinde Ayarlar, Kısayollar ve hakkında, Kaynaklar ve lisanslar bölümünde listelenir.
 
