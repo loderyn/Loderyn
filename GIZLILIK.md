@@ -1,6 +1,6 @@
 # Loderyn Gizlilik Politikası ve Kullanım Koşulları
 
-Son güncelleme: 22 Aralık 2026
+Son güncelleme: 23 Aralık 2026
 
 Bu metin, Loderyn masaüstü uygulamasının hangi bilgileri nerede tuttuğunu, hangi durumlarda bilgisayarından dışarı bilgi gittiğini, bunun amacını, hukuki sebebini, alıcısını ve haklarını açıklar. Bu metni okuman, hiçbir işleme için açık rıza vermen anlamına gelmez. Açık rıza gereken durumlarda rızan bu metinden ayrı olarak, ilgili özelliği kullanmadan hemen önce istenir.
 
@@ -151,6 +151,7 @@ Bu metin değişirse en üstteki tarih güncellenir ve Loderyn bir sonraki açı
 - Loderyn ücretsiz sunulur. Kesintisiz ya da hatasız çalışacağı ve yapay zekâ çıktılarının doğruluğu garanti edilmez. Önemli verilerini düzenli olarak yedeklemen önerilir.
 - Bu hükümler, yürürlükteki emredici mevzuat gereği sınırlandırılamayan tüketici haklarını ve geliştiricinin kanundan doğan sorumluluğunu ortadan kaldırmaz.
 - Yapay zekânın ürettiği özetler, sorular, kartlar ve kelime bilgileri yanlış ya da eksik olabilir. Bunları asıl kaynakla karşılaştırarak kullan.
+- Yapay zekâ özellikleri senin kendi Google hesabınla ve anahtarınla çalışır. Anahtarın ücretsiz kullanımdaysa ("Free tier") Google ücret almaz. Google hesabında faturalandırmayı açtıysan ("Set up billing") Google, kullanımın için ücret alabilir. Bu ücret Google ile senin arandadır; anahtarının ücret durumunu ve harcamanı takip etmek senin sorumluluğundadır. Loderyn bu ücreti ödemez, iade etmez ve hesabının ücretli olup olmadığını göremez.
 - Loderyn'e eklediğin dosyaların telif hakları sahiplerine aittir. Loderyn bu dosyaları yalnızca senin bilgisayarında gösterir ve kimseyle paylaşmaz. Dosyaları kullanma yetkisine sahip olduğundan, okulunun ya da iş yerinin ve dosya sahibinin kurallarına uyduğundan emin olmak senin sorumluluğundadır. Yapay zekâya göndermek de buna dahildir.
 - Loderyn'i yasalara aykırı bir amaçla kullanamazsın.
 - Loderyn'de kullanılan açık kaynak kod kütüphaneleri ve lisansları, uygulamanın içinde Ayarlar, Kısayollar ve hakkında, Kaynaklar ve lisanslar bölümünde listelenir.
