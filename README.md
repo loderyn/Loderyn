@@ -1,13 +1,13 @@
 <p align="center"><img src="images/logo.png" alt="Loderyn" width="96"></p>
 <h1 align="center">Loderyn</h1>
-<p align="center"><b>Your studies, in one window.</b><br>Coming soon to the Microsoft Store · Windows 10 / 11</p>
+<p align="center"><b>Plan it. Read it. Get it done.</b><br>Coming soon to the Microsoft Store · Windows 10 / 11</p>
 <p align="center"><a href="PRIVACY.md">Privacy and terms</a> · <a href="https://x.com/loderynapp">X</a> · <a href="https://www.instagram.com/loderynapp/">Instagram</a></p>
 
 <img src="images/calendar.webp" alt="Weekly classes and study sessions in the Loderyn calendar" width="100%">
 
-Loderyn brings your study plan, exam calendar, PDFs, notes and focus timer together in one Windows app. It works offline, with no account.
+Loderyn is a productivity app for Windows. Your calendar, PDFs, notes and focus timer in one window. It works offline, with no account.
 
-## What will you study today?
+## What will you get done today?
 
 <table>
   <tr>
