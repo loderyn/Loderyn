@@ -28,6 +28,7 @@ Uygulamaya girdiğin her şey bilgisayarındaki "Loderyn Verileri" klasöründe,
 - PDF'lerdeki vurgular ve notlar
 - Kitaplığa eklediğin dosyaların kopyaları ve küçük önizlemeleri
 - Ayarlar ve otomatik yedekler
+- Gönderdiğin geri bildirimlerin birer kopyası
 - Yapay zekânın verdiği cevapların kopyası (aynı belge için tekrar istek gönderilmesin diye)
 - Yapay zekâ için yapıştırdığın Google Gemini anahtarı. Bu anahtar Windows'un kendi şifreleme sistemiyle (DPAPI) şifrelenir ve yalnızca senin Windows hesabınla çözülebilir.
 
@@ -43,7 +44,7 @@ Yapay zekâ özellikleri isteğe bağlıdır ve kapalı gelir. Açmak için kend
 
 **Ne zaman, ne gönderilir?** İçerik yalnızca sen bir yapay zekâ özelliğini kullandığında gönderilir:
 
-- **Özet, deneme testi ve kart üretme:** Seçtiğin belgenin metni. Belge taranmışsa ya da metni okunamıyorsa PDF dosyasının kendisi.
+- **Özet, deneme testi ve kart üretme:** Seçtiğin belgenin metni. Belge taranmışsa ya da metni okunamıyorsa PDF dosyasının kendisi. Test yarıda kesilirse kalan sorular istenirken o ana kadar hazırlanan sorular da gönderilir.
 - **Belgeye soru sorma:** Belgenin metni ya da PDF'i, sorduğun soru ve aynı konuşmadaki son 4 soru ile cevap.
 - **Kavram çıkarma:** Seçtiğin sayfaların içeriği.
 - **Kelime anlamı:** Aradığın kelime ve varsa içinde geçtiği cümle.
@@ -97,7 +98,7 @@ Loderyn'de bir hata olursa ayrıntısı yalnızca bilgisayarındaki "hata.log" d
 - **Alıcı ve aktarım:** Seçeneklerin bir Google Apps Script aracılığıyla geliştiricinin destek için kullandığı ayrı bir Gmail hesabına iletilir ve Google'ın Türkiye dışındaki sunucularında saklanır. Her internet bağlantısında olduğu gibi, gönderim sırasında IP adresin Google tarafından teknik olarak görülebilir; bu bilgi geliştiriciye iletilmez.
 - **Saklama süresi:** Geri bildirimler gönderildikten 90 gün sonra otomatik olarak çöp kutusuna taşınır ve Gmail tarafından en geç 30 gün içinde kalıcı olarak silinir.
 
-Hiçbir geri bildirim sen Gönder'e basmadan gönderilmez.
+Hiçbir geri bildirim sen Gönder'e basmadan gönderilmez. Bastığında internet yoksa geri bildirimin bilgisayarında saklanır ve sonra kendiliğinden gönderilir.
 
 ### 4.3. Microsoft Store ve Windows
 
