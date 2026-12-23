@@ -164,3 +164,7 @@ This section is about Loderyn's page on github.com, not the app.
 The page is on GitHub's own website and is run by GitHub, Inc. When you open it, GitHub receives technical information such as your IP address and browser details, may process it on servers outside Türkiye and may use cookies. The [GitHub Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) applies.
 
 The developer doesn't see or record your IP address. GitHub shows the developer only aggregate numbers, such as how many times the page was opened and which sites visitors came from. The developer adds no forms, counters or tracking tools to the page.
+
+## 12. loderyn.com
+
+The loderyn.com introduction page is published through Cloudflare. When you open it, Cloudflare processes technical information such as your IP address so that it can show you the page. We don't record this information; the page has no cookies, forms or visitor counter.
