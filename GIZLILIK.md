@@ -164,3 +164,7 @@ Bu bölüm uygulamayı değil, Loderyn'in github.com üzerindeki tanıtım sayfa
 Sayfa GitHub'ın kendi sitesinde durur ve GitHub, Inc. tarafından işletilir. Sayfayı açtığında IP adresin ve tarayıcı bilgin gibi teknik bilgileri GitHub alır, Türkiye dışındaki sunucularında da işleyebilir ve çerez kullanabilir. Buna [GitHub Gizlilik Bildirimi](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) uygulanır.
 
 Geliştirici IP adresini görmez ve kaydetmez. GitHub geliştiriciye yalnızca sayfanın kaç kez açıldığı ve ziyaretçilerin hangi sitelerden geldiği gibi toplu sayılar gösterir. Geliştirici sayfaya form, sayaç ya da takip aracı eklemez.
+
+## 12. loderyn.com
+
+loderyn.com tanıtım sayfası Cloudflare üzerinden yayınlanır. Sayfayı açtığında Cloudflare, sayfayı sana gösterebilmek için IP adresin gibi teknik bilgileri işler. Biz bu bilgileri kaydetmeyiz; sayfada çerez, form ya da ziyaretçi sayacı yoktur.
