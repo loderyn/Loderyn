@@ -157,6 +157,7 @@ Information leaves your computer only when you use AI or send feedback. The [pri
 | `Ctrl` `M` | Knowledge map |
 | `Ctrl` `0` | Weekly report |
 | `Ctrl` `Shift` `T` | Switch between light and dark theme |
+| `F1` | Guided tour of the app |
 
 ## Questions you might have
 
