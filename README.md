@@ -6,6 +6,8 @@
 
 <p align="center"><b>Coming soon to the Microsoft Store</b> · Free · Windows 10 and 11 · English and Turkish</p>
 
+<p align="center"><b>Beta testers wanted.</b> The closed beta is open and free. If you use Windows 10 or 11, send a message on <a href="https://www.instagram.com/loderynapp/">Instagram</a> or <a href="https://x.com/loderynapp">X</a>.</p>
+
 <p align="center">
   <a href="#plan">Plan</a> ·
   <a href="#read">Read</a> ·
@@ -160,7 +162,7 @@ Information leaves your computer only when you use AI or send feedback. The [pri
 
 <details>
 <summary><b>When can I download it?</b></summary>
-<br>Loderyn is coming soon to the Microsoft Store. Follow <a href="https://x.com/loderynapp">X</a> or <a href="https://www.instagram.com/loderynapp/">Instagram</a> to hear when it is out. There is no download here yet.
+<br>Loderyn is coming soon to the Microsoft Store. Follow <a href="https://x.com/loderynapp">X</a> or <a href="https://www.instagram.com/loderynapp/">Instagram</a> to hear when it is out. There is no download here yet. To try it early, message us on either one about the closed beta.
 </details>
 
 <details>
