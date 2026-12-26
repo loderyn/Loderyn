@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/hero.webp" alt="Loderyn. Plan it. Read it. Get it done. The Today screen of the Windows app, with a daily plan, tomorrow's classes and upcoming exams." width="100%">
+  <img src="images/hero.webp" alt="Loderyn. Your whole day, in one window. The Today screen of the Windows app in three of its themes, with the day's timeline and a goal ring." width="100%">
 </p>
 
 <h3 align="center">Your calendar, PDFs, notes and focus timer. One window, no account.</h3>
@@ -9,7 +9,10 @@
 <p align="center"><b>Beta testers wanted.</b> The closed beta is open and free. If you use Windows 10 or 11, send a message on <a href="https://www.instagram.com/loderynapp/">Instagram</a> or <a href="https://x.com/loderynapp">X</a>.</p>
 
 <p align="center">
+  <a href="#new-in-107">What's new</a> ·
+  <a href="#make-it-yours">Themes</a> ·
   <a href="#plan">Plan</a> ·
+  <a href="#everyday-things">Everyday</a> ·
   <a href="#read">Read</a> ·
   <a href="#remember">Remember</a> ·
   <a href="#focus">Focus</a> ·
@@ -25,25 +28,54 @@ Your plan is in one app, the PDF is in another, the notes are in a third, and th
 
 <table>
   <tr>
-    <td align="center" width="25%"><b>Free</b><br>No ads, no subscription</td>
+    <td align="center" width="25%"><b>Free</b><br>No ads, nothing to buy</td>
     <td align="center" width="25%"><b>No account</b><br>Install it and start</td>
     <td align="center" width="25%"><b>Works offline</b><br>Only AI and feedback go online</td>
     <td align="center" width="25%"><b>Native Windows app</b><br>Not a web page in a window</td>
   </tr>
 </table>
 
+## New in 1.0.7
+
+- **Eight themes**, seven font styles and eight logo colors
+- **To-do board** and **habits**
+- **Reminders** and a **quick note** box that opens from any program
+- **Focus sounds**, a mini timer and new full-screen backgrounds
+- **"What do I need on the final?"** Exam scores out of 100, worked out for you
+- **A new Today page** with a timeline of your day
+
+After each update, Loderyn shows a short list of what changed. You can open it again from Settings.
+
+## Make it yours
+
+<img src="images/themes.webp" alt="The Today screen in eight themes: Loderyn, Midnight, Forest, Coffee, Ocean, Sunset, Sakura and Neon" width="100%">
+
+- **Eight themes**, each with a light and a dark version. Colors, artwork, headings and full-screen focus change together.
+- **Themes that follow the clock**, if you want mornings and evenings to look different.
+- **Seven font styles.** A single note can have a font of its own.
+- **Eight logo colors** and four looks for the focus timer.
+
 ## Plan
 
-<img src="images/plan.webp" alt="The weekly calendar with the exam countdown screen in front of it" width="100%">
+<img src="images/plan.webp" alt="The weekly calendar with the Today screen in front of it, in the Midnight theme" width="100%">
 
-- **Today** shows the day's sessions, classes, recent notes and the nearest deadline. Press Start on a session and the timer runs for it.
+- **Today** puts your classes, sessions and reminders on one timeline, with a ring for your daily goal. Press Start on a session and the timer runs for it.
 - **Calendar** puts your weekly schedule, planned sessions and exams side by side.
-- **Exam prep** counts down the days, shows how ready you are and builds a daily plan from the topics you have left.
+- **Exam prep** counts down the days, shows how ready you are and builds a daily plan from the topics you have left. Miss a day and the work is spread over the days that remain.
 - **Export** your calendar to Google Calendar, Outlook or Apple Calendar as an `.ics` file.
+
+## Everyday things
+
+<img src="images/everyday.webp" alt="The to-do board with three columns in the Forest theme, with the habits screen in front of it" width="100%">
+
+- **To-do board** with three columns: To do, Doing and Done. Drag a card to move it.
+- **Habits** you check off each day, with a count of how long you have kept them.
+- **Reminders** that open a small window when it is time. Loderyn has to be running for them.
+- **Quick note** with `Ctrl` `Alt` `N`, even while you are in another program.
 
 ## Read
 
-<img src="images/read.webp" alt="The PDF reader with highlighted text and page notes, with the library in front of it" width="100%">
+<img src="images/read.webp" alt="The PDF reader with highlighted text and page notes, with the notes screen in front of it" width="100%">
 
 - **Highlight in four colors**, add page notes and search inside the PDF.
 - **Turn a selection into a flashcard** without leaving the page.
@@ -54,26 +86,28 @@ Your plan is in one app, the PDF is in another, the notes are in a third, and th
 
 <img src="images/remember.webp" alt="The knowledge map linking courses, topics and concepts, with the dictionary in front of it" width="100%">
 
-- **Notes** with headings, lists, checkboxes, quotes and code, linked to your courses.
+- **Notes** with headings, lists, checkboxes, quotes, code and emoji, linked to your courses.
 - **Flashcards** that come back shortly before you would forget them.
 - **Knowledge map** that draws the links between courses, topics, notes and concepts.
 - **Dictionary** for the English words you look up, with a word quiz.
 
 ## Focus
 
-<img src="images/progress.webp" alt="The weekly report with daily bars, with the Pomodoro focus timer in front of it" width="100%">
+<img src="images/progress.webp" alt="The focus timer in the Ocean theme, with full-screen focus in front of it" width="100%">
 
 - **Pomodoro timer** with your own lengths. Start or pause it from any screen with `Ctrl` `Space`.
+- **Focus sounds** that stop on breaks: trees, a stream, rain, the sea, a fireplace, a deep hum and piano. They work offline.
+- **Full-screen mode** with a moving background, or a mini timer that stays in a corner.
 - **Weekly report** with time per day and per course, compared with the week before.
 - **Question log and mistake book** that show which topics keep going wrong.
 
 ## For students
 
-<img src="images/term.webp" alt="The course list with progress bars, with the grade average screen in front of it" width="100%">
+<img src="images/term.webp" alt="The grade average screen, with the course list in front of it" width="100%">
 
 - **Courses** with topics, progress, exams, notes and files on one page.
 - **Attendance** that tells you how many hours you can still miss.
-- **Grade average** that updates as soon as you change a letter grade.
+- **Grade average** from letter grades or exam scores out of 100. Enter your midterm and see what you need on the final.
 
 Not a student? Hide the pages you don't need. The calendar, reader, notes and timer work the same.
 
@@ -86,6 +120,10 @@ Not a student? Hide the pages you don't need. The calendar, reader, notes and ti
   <tr>
     <td width="50%"><img src="images/today.webp" alt="Today screen" width="100%"><br><b>Today</b></td>
     <td width="50%"><img src="images/calendar.webp" alt="Calendar screen" width="100%"><br><b>Calendar</b></td>
+  </tr>
+  <tr>
+    <td><img src="images/todo.webp" alt="To-do board" width="100%"><br><b>To-do</b></td>
+    <td><img src="images/habits.webp" alt="Habits screen" width="100%"><br><b>Habits</b></td>
   </tr>
   <tr>
     <td><img src="images/exams.webp" alt="Exam prep screen" width="100%"><br><b>Exam prep</b></td>
@@ -150,14 +188,16 @@ Information leaves your computer only when you use AI or send feedback. The [pri
 | Shortcut | What it does |
 |---|---|
 | `Ctrl` `K` | Search notes, courses, files and words |
+| `Ctrl` `Alt` `N` | Quick note, from any program |
 | `Ctrl` `N` | New note |
+| `Ctrl` `G` | To-do board |
+| `Ctrl` `H` | Habits |
 | `Ctrl` `O` | Add a file to the library |
 | `Ctrl` `Space` | Start or pause the focus timer |
 | `Ctrl` `E` | Exam prep |
 | `Ctrl` `M` | Knowledge map |
 | `Ctrl` `0` | Weekly report |
 | `Ctrl` `Shift` `T` | Switch between light and dark theme |
-| `F1` | Guided tour of the app |
 
 ## Questions you might have
 
@@ -168,7 +208,7 @@ Information leaves your computer only when you use AI or send feedback. The [pri
 
 <details>
 <summary><b>Is it really free?</b></summary>
-<br>Yes. There are no ads and nothing to buy inside the app. AI features use your own Google Gemini key, under Google's terms and limits.
+<br>Yes, all of it, including every theme. There are no ads and nothing to buy inside the app. AI features use your own Google Gemini key, under Google's terms and limits.
 </details>
 
 <details>

@@ -1,6 +1,6 @@
 # Loderyn Gizlilik Politikası ve Kullanım Koşulları
 
-Son güncelleme: 23 Aralık 2026
+Son güncelleme: 26 Aralık 2026
 
 Bu metin, Loderyn masaüstü uygulamasının hangi bilgileri nerede tuttuğunu, hangi durumlarda bilgisayarından dışarı bilgi gittiğini, bunun amacını, hukuki sebebini, alıcısını ve haklarını açıklar. Bu metni okuman, hiçbir işleme için açık rıza vermen anlamına gelmez. Açık rıza gereken durumlarda rızan bu metinden ayrı olarak, ilgili özelliği kullanmadan hemen önce istenir.
 
@@ -22,8 +22,10 @@ Loderyn'i bağımsız bir geliştirici yapar. Loderyn'in destek e-postası yoktu
 Uygulamaya girdiğin her şey bilgisayarındaki "Loderyn Verileri" klasöründe, yerel bir SQLite veritabanında durur:
 
 - Dersler, konular, sınavlar, çalışma planı ve odak süreleri
+- Yapılacaklar panosundaki işler ve alışkanlık takibi
+- Kurduğun hatırlatmalar. Saati gelince Loderyn ekranda bir pencere açar ve hatırlatmanın adını Windows bildirim merkezine yazar. Bu, bilgisayarının içinde olur; Loderyn hatırlatmalarını hiçbir yere göndermez.
 - Derslere yazdığın öğretim elemanı, ders saatleri, sınıf ve kredi bilgileri
-- Devamsızlık kayıtların, harf notların ve bunlardan hesaplanan not ortalaman
+- Devamsızlık kayıtların, sınav notların, harf notların ve bunlardan hesaplanan not ortalaman
 - Notlar, kartlar, soru kayıtları, kavramlar ve sözlüğüne eklediğin kelimeler
 - PDF'lerdeki vurgular ve notlar
 - Kitaplığa eklediğin dosyaların kopyaları ve küçük önizlemeleri
@@ -46,12 +48,13 @@ Yapay zekâ özellikleri isteğe bağlıdır ve kapalı gelir. Açmak için kend
 
 - **Özet, deneme testi ve kart üretme:** Seçtiğin belgenin metni. Belge taranmışsa ya da metni okunamıyorsa PDF dosyasının kendisi. Test yarıda kesilirse kalan sorular istenirken o ana kadar hazırlanan sorular da gönderilir.
 - **Belgeye soru sorma:** Belgenin metni ya da PDF'i, sorduğun soru ve aynı konuşmadaki son 4 soru ile cevap.
+- **Okuduğun bölümden 3 soru:** Sınav planında okuduğun bölümün sayfaları, PDF olarak. Bölüm çok büyükse sayfaların bir kısmı. Verdiğin cevaplar ve sonucun gönderilmez, bilgisayarında kalır.
 - **Kavram çıkarma:** Seçtiğin sayfaların içeriği.
 - **Kelime anlamı:** Aradığın kelime ve varsa içinde geçtiği cümle.
 - **Her istekte:** Gemini anahtarın ve ne yapılacağını anlatan hazır yönerge. İnternet bağlantısı gereği Google IP adresini de görür.
 - **Anahtarı denerken ve model seçilirken:** Yalnızca anahtarın gönderilir; belge gönderilmez.
 
-Word ve PowerPoint dosyaları gönderilmeden önce bilgisayarında PDF'e çevrilir. Diğer notların, derslerin, sınavların, çalışma sürelerin ve seçmediğin dosyalar gönderilmez.
+Word ve PowerPoint dosyaları gönderilmeden önce bilgisayarında PDF'e çevrilir. Diğer notların, derslerin, sınavların, hatırlatmaların, çalışma sürelerin ve seçmediğin dosyalar gönderilmez.
 
 **Amaç:** İstediğin özeti, testi, kartı, kavramı ya da cevabı üretmek.
 
@@ -149,7 +152,7 @@ Bu metin değişirse en üstteki tarih güncellenir ve Loderyn bir sonraki açı
 ## 10. Kullanım koşulları
 
 - Bu kullanım koşulları, KVKK kapsamındaki açık rızalardan ayrıdır. Koşulları kabul etmen, yapay zekâ için açık rıza vermen anlamına gelmez.
-- Loderyn ücretsiz sunulur. Kesintisiz ya da hatasız çalışacağı ve yapay zekâ çıktılarının doğruluğu garanti edilmez. Önemli verilerini düzenli olarak yedeklemen önerilir.
+- Loderyn ücretsiz sunulur. Kesintisiz ya da hatasız çalışacağı ve yapay zekâ çıktılarının doğruluğu garanti edilmez. Önemli verilerini düzenli olarak yedeklemen önerilir. Hatırlatmalar yalnızca Loderyn açıkken ekrana gelir; kaçırmaman gereken işler için tek başına buna güvenme.
 - Bu hükümler, yürürlükteki emredici mevzuat gereği sınırlandırılamayan tüketici haklarını ve geliştiricinin kanundan doğan sorumluluğunu ortadan kaldırmaz.
 - Yapay zekânın ürettiği özetler, sorular, kartlar ve kelime bilgileri yanlış ya da eksik olabilir. Bunları asıl kaynakla karşılaştırarak kullan.
 - Yapay zekâ özellikleri senin kendi Google hesabınla ve anahtarınla çalışır. Anahtarın ücretsiz kullanımdaysa ("Free tier") Google ücret almaz. Google hesabında faturalandırmayı açtıysan ("Set up billing") Google, kullanımın için ücret alabilir. Bu ücret Google ile senin arandadır; anahtarının ücret durumunu ve harcamanı takip etmek senin sorumluluğundadır. Loderyn bu ücreti ödemez, iade etmez ve hesabının ücretli olup olmadığını göremez.
