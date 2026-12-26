@@ -35,7 +35,7 @@ Your plan is in one app, the PDF is in another, the notes are in a third, and th
   </tr>
 </table>
 
-## New in 1.0.7
+## New in 1.0.8
 
 - **Eight themes**, seven font styles and eight logo colors
 - **To-do board** and **habits**
