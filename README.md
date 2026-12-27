@@ -213,7 +213,7 @@ Information leaves your computer only when you use AI or send feedback. The [pri
 
 <details>
 <summary><b>When can I download it?</b></summary>
-<br>Loderyn is coming soon to the Microsoft Store. Follow <a href="https://x.com/loderynapp">X</a> or <a href="https://www.instagram.com/loderynapp/">Instagram</a> to hear when it is out. There is no download here yet. To try it early, message us on either one about the closed beta.
+<br>Loderyn is coming soon to the Microsoft Store and Play Store. Follow <a href="https://x.com/loderynapp">X</a> or <a href="https://www.instagram.com/loderynapp/">Instagram</a> to hear when it is out. There is no download here yet. To try it early, message us on either one about the closed beta.
 </details>
 
 <details>
@@ -240,7 +240,7 @@ Information leaves your computer only when you use AI or send feedback. The [pri
 
 <p align="center">
   <img src="images/logo.png" alt="Loderyn logo" width="56"><br>
-  <b>Loderyn</b> is coming soon to the Microsoft Store, and very soon to Android.<br>
+  <b>Loderyn</b> is coming soon to the Microsoft Store and Play Store.<br>
   <a href="https://x.com/loderynapp">X</a> · <a href="https://www.instagram.com/loderynapp/">Instagram</a> · <a href="PRIVACY.md">Privacy and terms</a>
 </p>
 
