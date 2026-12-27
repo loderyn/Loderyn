@@ -4,11 +4,12 @@
 
 <h3 align="center">Plan your day, get things done, build habits, take notes, read and focus. One window, no account.</h3>
 
-<p align="center"><b>Coming soon to the Microsoft Store</b> · Free · Windows 10 and 11 · English and Turkish</p>
+<p align="center"><b>Coming soon to the Microsoft Store and Play Store</b> · Free · English and Turkish</p>
 
 <p align="center"><b>Beta testers wanted.</b> The closed beta is open and free. If you use Windows 10 or 11, send a message on <a href="https://www.instagram.com/loderynapp/">Instagram</a> or <a href="https://x.com/loderynapp">X</a>.</p>
 
 <p align="center">
+  <a href="#coming-very-soon-to-android">Android</a> ·
   <a href="#new-in-108">What's new</a> ·
   <a href="#make-it-yours">Themes</a> ·
   <a href="#plan">Plan</a> ·
@@ -34,6 +35,14 @@ Your plan is in one app, the PDF is in another, the notes are in a third, and th
     <td align="center" width="25%"><b>Native Windows app</b><br>Not a web page in a window</td>
   </tr>
 </table>
+
+## Coming very soon to Android
+
+<img src="images/android.webp" alt="Coming very soon to Android. A tablet with the words Get your pen ready written on it by hand." width="100%">
+
+Loderyn is on its way to your tablet. Open a PDF, write on it in your own handwriting and keep your notes right beside it. It is being designed for tablets first, and it will come to phones too. Still free, still no account.
+
+Your laptop's days on the couch are numbered. Follow [Instagram](https://www.instagram.com/loderynapp/) or [X](https://x.com/loderynapp) to hear when it is out.
 
 ## New in 1.0.8
 
@@ -213,8 +222,8 @@ Information leaves your computer only when you use AI or send feedback. The [pri
 </details>
 
 <details>
-<summary><b>Does it work on Mac, Linux or a phone?</b></summary>
-<br>No. Loderyn is for Windows 10 and 11 only.
+<summary><b>Does it work on Android, Mac or Linux?</b></summary>
+<br>Today it runs on Windows 10 and 11. An Android version for tablets and phones is <a href="#coming-very-soon-to-android">coming very soon</a>. There is no Mac, Linux or iPhone version.
 </details>
 
 <details>
@@ -231,8 +240,8 @@ Information leaves your computer only when you use AI or send feedback. The [pri
 
 <p align="center">
   <img src="images/logo.png" alt="Loderyn logo" width="56"><br>
-  <b>Loderyn</b> is coming soon to the Microsoft Store.<br>
+  <b>Loderyn</b> is coming soon to the Microsoft Store, and very soon to Android.<br>
   <a href="https://x.com/loderynapp">X</a> · <a href="https://www.instagram.com/loderynapp/">Instagram</a> · <a href="PRIVACY.md">Privacy and terms</a>
 </p>
 
-<p align="center"><sub>This page introduces Loderyn; the source code is not published here. Loderyn is an independent app and is not affiliated with Google, Microsoft, Apple or GitHub.<br>© 2026 Loderyn</sub></p>
+<p align="center"><sub>This page introduces Loderyn; the source code is not published here. Loderyn is an independent app and is not affiliated with Google, Microsoft, Apple or GitHub. Android is a trademark of Google LLC.<br>© 2026 Loderyn</sub></p>
