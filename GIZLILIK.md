@@ -81,7 +81,7 @@ Bu bilgiler Google'ın 23 Mart 2026 tarihli şartlarına dayanır. Google şartl
 
 **İzin ve yaş:** Yapay zekâyı ilk açtığında 18 yaşını doldurduğunu onaylaman ve açık rıza vermen istenir. Kutular boş gelir. Google'ın kuralları gereği 18 yaşından küçükler bu özellikleri kullanamaz.
 
-**Avrupa ve Birleşik Krallık:** Google'ın kuralları gereği Avrupa Ekonomik Alanı, İsviçre ve Birleşik Krallık'taki kullanıcılar yalnızca ücretli Gemini hizmetini kullanabilir.
+**Avrupa ve Birleşik Krallık:** Google'ın kuralları nedeniyle yapay zekâ özellikleri Avrupa Ekonomik Alanı, İsviçre ve Birleşik Krallık'ta kapalıdır. Loderyn bunu Windows'taki ülke ayarına bakarak anlar. Bu bilgi bilgisayarından çıkmaz ve kaydedilmez. Uygulamanın geri kalanı bu ülkelerde de aynen çalışır.
 
 **Bilgisayarında kalanlar:** Aynı istek tekrar gönderilmesin diye özet, test, kart ve kavramların bir kopyası bilgisayarında saklanır. Bunları Ayarlar, Veriler ve yedek, Bütün verilerimi sil ile silebilirsin. Anahtarın Windows'un şifreleme sistemiyle (DPAPI) şifrelenerek saklanır.
 

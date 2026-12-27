@@ -81,7 +81,7 @@ This information is based on Google's terms dated 23 March 2026. Google may chan
 
 **Permission and age:** the first time you turn on AI, you're asked to confirm that you are at least 18 and to give explicit consent. The boxes start unticked. Under Google's rules, people under 18 can't use these features.
 
-**Europe and the United Kingdom:** under Google's rules, users in the European Economic Area, Switzerland and the United Kingdom may use only the paid Gemini service.
+**Europe and the United Kingdom:** because of Google's rules, the AI features are turned off in the European Economic Area, Switzerland and the United Kingdom. Loderyn knows this from the country setting in Windows. That information doesn't leave your computer and isn't recorded. The rest of the app works as usual in these countries.
 
 **What stays on your computer:** so that the same request isn't sent again, a copy of the summaries, quizzes, cards and concepts is kept on your computer. You can delete them with Settings, Data and backup, Delete all my data. Your key is stored encrypted with Windows' own encryption system (DPAPI).
 
