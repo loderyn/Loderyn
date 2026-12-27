@@ -175,8 +175,6 @@ The developer doesn't see or record your IP address. GitHub shows the developer 
 
 The loderyn.com introduction page is published through Cloudflare. When you open it, Cloudflare processes technical information such as your IP address so that it can show you the page. We don't record this information; the page has no cookies, forms or visitor counter.
 
-## 13. Social media and the test group
+## 13. Social media
 
 Loderyn has accounts on Instagram, TikTok and X. When you visit those sites, each platform processes your information under its own rules. If you send Loderyn a message or write a comment, the developer sees your username and what you wrote. It is used only to answer you and to solve the problem you describe; it is not matched with data in the app and is not sold to anyone. You can delete what you wrote on that platform. Don't share personal or confidential information in your message.
-
-If you gave the email address of your Microsoft account to try the app before it was open to everyone, the address was added to a test list in Microsoft Partner Center only so that you could download the app. To have it removed from the list, write to the same place where you gave it.

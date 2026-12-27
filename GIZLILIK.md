@@ -175,8 +175,6 @@ Geliştirici IP adresini görmez ve kaydetmez. GitHub geliştiriciye yalnızca s
 
 loderyn.com tanıtım sayfası Cloudflare üzerinden yayınlanır. Sayfayı açtığında Cloudflare, sayfayı sana gösterebilmek için IP adresin gibi teknik bilgileri işler. Biz bu bilgileri kaydetmeyiz; sayfada çerez, form ya da ziyaretçi sayacı yoktur.
 
-## 13. Sosyal medya ve deneme grubu
+## 13. Sosyal medya
 
 Loderyn'in Instagram, TikTok ve X hesapları vardır. Bu sitelere girdiğinde bilgilerini o platform kendi kurallarına göre işler. Loderyn'e mesaj ya da yorum yazarsan geliştirici kullanıcı adını ve yazdığını görür. Bunu yalnızca sana cevap vermek ve anlattığın sorunu çözmek için kullanır; uygulamadaki verilerle eşleştirmez ve kimseye satmaz. Yazdığını o platformdan silebilirsin. Mesajında kişisel ya da gizli bilgi paylaşma.
-
-Uygulama herkese açılmadan önce denemek için Microsoft hesabının e-posta adresini verdiysen, bu adres yalnızca sana indirme izni açmak için Microsoft Partner Center'daki deneme listesine yazılmıştır. Listeden silinmesini istersen adresini verdiğin yerden yazman yeterlidir.
