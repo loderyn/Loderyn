@@ -198,6 +198,7 @@ Information leaves your computer only when you use AI or send feedback. The [pri
 | `Ctrl` `M` | Knowledge map |
 | `Ctrl` `0` | Weekly report |
 | `Ctrl` `Shift` `T` | Switch between light and dark theme |
+| `F11` | Full screen |
 
 ## Questions you might have
 
