@@ -1,6 +1,6 @@
 # Loderyn Gizlilik Politikası ve Kullanım Koşulları
 
-Son güncelleme: 26 Aralık 2026
+Son güncelleme: 27 Aralık 2026
 
 Bu metin, Loderyn masaüstü uygulamasının hangi bilgileri nerede tuttuğunu, hangi durumlarda bilgisayarından dışarı bilgi gittiğini, bunun amacını, hukuki sebebini, alıcısını ve haklarını açıklar. Bu metni okuman, hiçbir işleme için açık rıza vermen anlamına gelmez. Açık rıza gereken durumlarda rızan bu metinden ayrı olarak, ilgili özelliği kullanmadan hemen önce istenir.
 
@@ -12,6 +12,7 @@ Bu metin, Loderyn masaüstü uygulamasının hangi bilgileri nerede tuttuğunu, 
 - Bilgisayarından bilgi yalnızca şu durumlarda çıkar: yapay zekâ özelliklerini kullandığında (4.1) ve hazır seçeneklerden oluşan anonim geri bildirim gönderdiğinde (4.2). Bu aktarımları sen başlatırsın.
 - Bunlardan ayrı olarak Microsoft, Store ve Windows kapsamında kendi topladığı verileri kendi kurallarına göre işler (4.3).
 - Loderyn'in GitHub'daki tanıtım sayfasını açarsan GitHub, IP adresin gibi bilgileri kendi kurallarına göre işler (11. bölüm).
+- Loderyn'e sosyal medyadan yazarsan geliştirici mesajını ve kullanıcı adını görür (13. bölüm).
 
 ## 2. İletişim
 
@@ -137,6 +138,8 @@ Haklarını şöyle kullanabilirsin:
 - KVKK'nın öngördüğü başvuru ve şikâyet yollarını kullanma hakkın saklıdır.
 - Google'a doğrudan gönderilen yapay zekâ içerikleri geliştiricinin elinde değildir. Bunlarla ilgili taleplerini Google'ın kendi araçlarıyla ya da doğrudan Google'a iletebilirsin.
 
+Türkiye dışında yaşıyorsan, bulunduğun yerin veri koruma yasası (örneğin Avrupa Birliği'nde ve Birleşik Krallık'ta GDPR) sana verilerine erişme, düzeltme, silme, işlenmesini kısıtlama, taşıma, işlenmesine itiraz etme, verdiğin rızayı geri alma ve yaşadığın ülkedeki veri koruma kurumuna şikâyette bulunma hakkı verebilir. Uygulamaya girdiklerin kendi bilgisayarında durduğu için bunları uygulamanın içinden görebilir, düzeltebilir, yedekleyebilir ve silebilirsin.
+
 ## 7. Çocuklar
 
 Loderyn'in yapay zekâ özellikleri, Google'ın kuralları nedeniyle 18 yaşından küçükler için uygun değildir; 18 yaşından küçüksen bu özellikleri kullanma. Uygulamanın geri kalanı bilgisayarında çalışır ve geliştiriciye kişisel veri göndermez. 18 yaşından küçüksen, kişisel verilerinle ilgili taleplerini mümkünse velin ya da kanuni temsilcin aracılığıyla ilet.
@@ -171,3 +174,9 @@ Geliştirici IP adresini görmez ve kaydetmez. GitHub geliştiriciye yalnızca s
 ## 12. loderyn.com
 
 loderyn.com tanıtım sayfası Cloudflare üzerinden yayınlanır. Sayfayı açtığında Cloudflare, sayfayı sana gösterebilmek için IP adresin gibi teknik bilgileri işler. Biz bu bilgileri kaydetmeyiz; sayfada çerez, form ya da ziyaretçi sayacı yoktur.
+
+## 13. Sosyal medya ve deneme grubu
+
+Loderyn'in Instagram, TikTok ve X hesapları vardır. Bu sitelere girdiğinde bilgilerini o platform kendi kurallarına göre işler. Loderyn'e mesaj ya da yorum yazarsan geliştirici kullanıcı adını ve yazdığını görür. Bunu yalnızca sana cevap vermek ve anlattığın sorunu çözmek için kullanır; uygulamadaki verilerle eşleştirmez ve kimseye satmaz. Yazdığını o platformdan silebilirsin. Mesajında kişisel ya da gizli bilgi paylaşma.
+
+Uygulama herkese açılmadan önce denemek için Microsoft hesabının e-posta adresini verdiysen, bu adres yalnızca sana indirme izni açmak için Microsoft Partner Center'daki deneme listesine yazılmıştır. Listeden silinmesini istersen adresini verdiğin yerden yazman yeterlidir.
