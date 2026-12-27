@@ -2,14 +2,14 @@
   <img src="images/hero.webp" alt="Loderyn. Your whole day, in one window. The Today screen of the Windows app in three of its themes, with the day's timeline and a goal ring." width="100%">
 </p>
 
-<h3 align="center">Your calendar, PDFs, notes and focus timer. One window, no account.</h3>
+<h3 align="center">Plan your day, get things done, build habits, take notes, read and focus. One window, no account.</h3>
 
 <p align="center"><b>Coming soon to the Microsoft Store</b> · Free · Windows 10 and 11 · English and Turkish</p>
 
 <p align="center"><b>Beta testers wanted.</b> The closed beta is open and free. If you use Windows 10 or 11, send a message on <a href="https://www.instagram.com/loderynapp/">Instagram</a> or <a href="https://x.com/loderynapp">X</a>.</p>
 
 <p align="center">
-  <a href="#new-in-107">What's new</a> ·
+  <a href="#new-in-108">What's new</a> ·
   <a href="#make-it-yours">Themes</a> ·
   <a href="#plan">Plan</a> ·
   <a href="#everyday-things">Everyday</a> ·
