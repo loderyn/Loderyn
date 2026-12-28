@@ -6,8 +6,6 @@
 
 <p align="center"><b>Coming soon to the Microsoft Store and Play Store</b> · Free · English and Turkish</p>
 
-<p align="center"><b>Beta testers wanted.</b> The closed beta is open and free. If you use Windows 10 or 11, send a message on <a href="https://www.instagram.com/loderynapp/">Instagram</a> or <a href="https://x.com/loderynapp">X</a>.</p>
-
 <p align="center">
   <a href="#coming-very-soon-to-android">Android</a> ·
   <a href="#new-in-108">What's new</a> ·
@@ -42,7 +40,7 @@ Your plan is in one app, the PDF is in another, the notes are in a third, and th
 
 Loderyn is on its way to your tablet. Open a PDF, write on it in your own handwriting and keep your notes right beside it. It is being designed for tablets first, and it will come to phones too. Still free, still no account.
 
-Your laptop's days on the couch are numbered. Follow [Instagram](https://www.instagram.com/loderynapp/) or [X](https://x.com/loderynapp) to hear when it is out.
+Your laptop's days on the couch are numbered. Follow [Instagram](https://www.instagram.com/loderynapp/) to hear when it is out.
 
 ## New in 1.0.8
 
@@ -213,7 +211,7 @@ Information leaves your computer only when you use AI or send feedback. The [pri
 
 <details>
 <summary><b>When can I download it?</b></summary>
-<br>Loderyn is coming soon to the Microsoft Store and Play Store. Follow <a href="https://x.com/loderynapp">X</a> or <a href="https://www.instagram.com/loderynapp/">Instagram</a> to hear when it is out. There is no download here yet. To try it early, message us on either one about the closed beta.
+<br>Loderyn is coming soon to the Microsoft Store and Play Store. Follow <a href="https://www.instagram.com/loderynapp/">Instagram</a> to hear when it is out. There is no download here yet.
 </details>
 
 <details>
@@ -241,7 +239,7 @@ Information leaves your computer only when you use AI or send feedback. The [pri
 <p align="center">
   <img src="images/logo.png" alt="Loderyn logo" width="56"><br>
   <b>Loderyn</b> is coming soon to the Microsoft Store and Play Store.<br>
-  <a href="https://x.com/loderynapp">X</a> · <a href="https://www.instagram.com/loderynapp/">Instagram</a> · <a href="PRIVACY.md">Privacy and terms</a>
+  <a href="https://www.instagram.com/loderynapp/">Instagram</a> · <a href="PRIVACY.md">Privacy and terms</a>
 </p>
 
 <p align="center"><sub>This page introduces Loderyn; the source code is not published here. Loderyn is an independent app and is not affiliated with Google, Microsoft, Apple or GitHub. Android is a trademark of Google LLC.<br>© 2026 Loderyn</sub></p>
