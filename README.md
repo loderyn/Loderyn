@@ -4,7 +4,7 @@
 
 <h3 align="center">Plan your day, get things done, build habits, take notes, read and focus. One window, no account.</h3>
 
-<p align="center"><b>Coming soon to the Microsoft Store and Play Store</b> · Free · English and Turkish</p>
+<p align="center"><b><a href="https://apps.microsoft.com/detail/9P190S778D3W">Get it from the Microsoft Store</a></b> · Coming soon to the Play Store · Free · English and Turkish</p>
 
 <p align="center">
   <a href="#coming-very-soon-to-android">Android</a> ·
@@ -175,7 +175,7 @@ Not a student? Hide the pages you don't need. The calendar, reader, notes and ti
 
 You can also ask a PDF a question and see which pages the answer came from, or have flashcards and word meanings prepared for you.
 
-AI is off until you turn it on. It uses your own Google Gemini key, asks for your consent first and sends only the content you choose, straight to Google. It is for people aged 18 or over, and it can make mistakes, so check anything important. Everything else works without it.
+AI is off until you turn it on. It uses your own Google Gemini key, asks for your consent first and sends only the content you choose, straight to Google. It is for people aged 18 or over, and it can make mistakes, so check anything important. Because of Google's rules, AI is turned off in the European Economic Area, Switzerland and the United Kingdom. Everything else works without it.
 
 ## Your data stays with you
 
@@ -211,7 +211,7 @@ Information leaves your computer only when you use AI or send feedback. The [pri
 
 <details>
 <summary><b>When can I download it?</b></summary>
-<br>Loderyn is coming soon to the Microsoft Store and Play Store. Follow <a href="https://www.instagram.com/loderynapp/">Instagram</a> to hear when it is out. There is no download here yet.
+<br>Now. Loderyn is free on the <a href="https://apps.microsoft.com/detail/9P190S778D3W">Microsoft Store</a> for Windows 10 and 11. The Android version is coming soon to the Play Store; follow <a href="https://www.instagram.com/loderynapp/">Instagram</a> to hear when it is out.
 </details>
 
 <details>
@@ -238,7 +238,7 @@ Information leaves your computer only when you use AI or send feedback. The [pri
 
 <p align="center">
   <img src="images/logo.png" alt="Loderyn logo" width="56"><br>
-  <b>Loderyn</b> is coming soon to the Microsoft Store and Play Store.<br>
+  <b>Loderyn</b> is on the <a href="https://apps.microsoft.com/detail/9P190S778D3W">Microsoft Store</a> and coming soon to the Play Store.<br>
   <a href="https://www.instagram.com/loderynapp/">Instagram</a> · <a href="PRIVACY.md">Privacy and terms</a>
 </p>
 
